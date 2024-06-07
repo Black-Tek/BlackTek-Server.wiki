@@ -1,4 +1,4 @@
-Instructions provided by : Gesior.pl
+By :  **Gesior.pl**
 
 # Prepare system
 `apt update && apt -y upgrade
