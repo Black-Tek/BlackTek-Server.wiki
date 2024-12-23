@@ -1,5 +1,3 @@
-# Getting Started
-
 We offer a few articles for getting started with BlackTek Server, depending on your needs.
 
 ### Compiling
