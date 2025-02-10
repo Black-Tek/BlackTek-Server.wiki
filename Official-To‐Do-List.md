@@ -1,5 +1,3 @@
-## **Official To-Do List** 
-
 **Welcome All,**
 
 **Since this is an Open Source project and many users have become interested in it's goals, and because it helps me to become more organized, I have decided to sit down and formally construct an "Official" To-Do List. With that being said, some of the things on the list have "prerequisites" and "sub-tasks" that go with them. I have not gone so far as to find and list every single prerequisite and task necessary for the completion of every item on the list, but instead I tried to give the entries assigned _keywords_ that sort of act as labels, by providing you with more information about what is expected for that entry to become completed. It is also worth noting that there are already 280 commits worth of changes to this project by the time I created this official listing (_1.0 is the only official release at this point in time_), and so there are literally dozens of other changes worth knowing about that you can find in the commit list, and also in each release's download contains a full list of all commits, as well as an abbreviated listing of changes per release.**
