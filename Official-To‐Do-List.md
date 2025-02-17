@@ -85,7 +85,7 @@
 
 ### Smaller Changes
 - Update to C++23
-- Add augments support to items.xml/toml
+- Add augments support to items.xml/toml ✅
 - Remove current migrations and update schema
 - Drop 0.x TFS function's compatibility support
 - Introduce Crafting with blueprint(s) configurable
